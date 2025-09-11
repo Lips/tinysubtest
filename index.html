@@ -13,22 +13,13 @@
   </style>
 </head>
 <body>
-  <h1>Subscribe to Tiny Arts Supply News</h1>
+  <h1>Subscribe to Ridgewood Commons info list</h1>
   <p>Get updates by email. We’ll send a confirmation message to finish signup.</p>
+  
+  <form action="https://lists.riseup.net/sympa/subscribe/ridgewoodcommonsnyc-info" method="POST">
+  <input type="email" name="email" placeholder="Your email">
+  <input type="submit" value="Subscribe">
+</form>
 
-  <form action="https://groups.electricembers.net/lists/www" method="post">
-    <label>
-      Email
-      <input type="email" name="email" required autocomplete="email" />
-    </label>
-    <label>
-      Name (optional)
-      <input type="text" name="gecos" autocomplete="name" />
-    </label>
-
-    <input type="hidden" name="list" value="tinyartssupply-news" />
-    <input type="hidden" name="action" value="subrequest" />
-    <button type="submit" name="action_subrequest">Subscribe</button>
-  </form>
 </body>
 </html>
